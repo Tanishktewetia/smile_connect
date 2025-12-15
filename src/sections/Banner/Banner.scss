@@ -1,0 +1,258 @@
+@import '../../sass/colors.scss';
+
+.banner-section {
+    height: 550px;
+    margin-top: 150px;
+    position: relative;
+    z-index: 1;
+    background-position: center;
+    background-size: cover;
+    border-radius: 10px;
+    overflow: hidden;
+    
+    &::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(0, 0, 0, 0.5);
+        z-index: 0;
+    }
+}
+
+.banner-text {
+    h1 {
+        font-size: 64px;
+        font-weight: 700;
+        margin-bottom: 20px;
+        color: #faef27;
+        line-height: 1.2;
+    }
+    position: relative;
+    z-index: 1;
+    color: white;
+    
+    p {
+        color: white;
+        font-size: 15px;
+        line-height: 1.6;
+        margin-bottom: 0;
+    }
+    
+    .banner-bottom {
+        margin-top: 30px;
+        display: flex;
+        justify-content: flex-start;
+
+        .banner-call {
+            display: flex;
+            align-items: center;
+
+            .icon {
+                width: 35px;
+                height: 35px;
+                margin-right: 30px;
+                background: $color-white;
+                border-radius: 12px;
+                position: relative;
+                z-index: 1;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 18px;
+                color: #3f8dbc;
+                flex-shrink: 0;
+
+                &:before {
+                    content: "";
+                    position: absolute;
+                    top: -35%;
+                    left: -35%;
+                    width: 60px;
+                    height: 60px;
+                    background: #ffffff;
+                    z-index: -1;
+                    opacity: 0.2;
+                    border-radius: 17px;
+                }
+            }
+            
+            .call-text {
+                p {
+                    font-size: 12px;
+                    text-transform: uppercase;
+                    color: white;
+                    font-weight: 700;
+                    margin-bottom: 3px;
+                }
+
+                h6 {
+                    font-size: 16px;
+                    text-transform: uppercase;
+                    font-weight: 700;
+                    color: white;
+                    margin-bottom: 0;
+                }
+            }
+        }
+    }
+}
+
+.banner-img-area {
+    position: relative;
+    text-align: center;
+    z-index: 1;
+}
+
+
+// Mobile Responsive
+@media (max-width: 575px) {
+
+    // Banner CSS
+    .banner-section {
+        height: 100%;
+        margin-top: 120px;
+    }
+    .banner-img-area {
+        .banner-img {
+            margin-bottom: 0;
+        }
+        
+    }
+    .banner-text {
+        text-align: left;
+        padding-top: 30px;
+        
+        h1 {
+            font-size: 30px;
+            margin-bottom: 15px;
+        }
+
+        .banner-bottom {
+            margin-top: 40px;
+            margin-bottom: 30px;
+            display: block;
+    
+            .theme-btn {
+                margin-right: 0px;
+                margin-bottom: 20px;
+                
+                a {
+                    padding: 15px 20px;
+                }
+            }
+    
+            .banner-call {
+                justify-content: center;
+
+                .call-text {
+                    text-align: left;
+                    p {
+                        font-size: 12px;
+                    }
+    
+                    h6 {
+                        font-size: 16px;
+                    }
+                }
+            }
+        }
+    }
+}
+
+
+@media (min-width: 576px) and (max-width: 767px) {
+    // Banner CSS
+    .banner-section {
+        height: 100%;
+        margin-top: 110px
+    }
+    .banner-img-area {
+        .banner-img {
+            margin-bottom: 0;
+        }
+        
+    }
+    .banner-text {
+        text-align: left;
+        padding-top: 30px;
+        
+        h1 {
+            font-size: 30px;
+            margin-bottom: 15px;
+        }
+
+        .banner-bottom {
+            margin-top: 40px;
+            margin-bottom: 30px;
+            display: block;
+    
+            .theme-btn {
+                margin-right: 0px;
+                margin-bottom: 20px;
+                
+                a {
+                    padding: 15px 20px;
+                }
+            }
+    
+            .banner-call {
+                justify-content: center;
+
+                .call-text {
+                    text-align: left;
+                    p {
+                        font-size: 12px;
+                    }
+    
+                    h6 {
+                        font-size: 16px;
+                    }
+                }
+            }
+        }
+    }
+}
+
+// Medium Devices Responsive
+@media (min-width: 768px) and (max-width: 991px) {
+    // Banner CSS
+    .banner-section {
+        height: 100%;
+        margin-top: 70px
+    }
+    .banner-img-area {
+        .banner-img {
+            margin-bottom: 0;
+        }
+        
+    }
+    .banner-text {
+        text-align: center;
+        padding-top: 30px;
+        
+        h1 {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .banner-bottom {
+            justify-content: center;
+        }
+    }
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+    .banner-text  {
+        h1 {
+            font-size: 45px;
+            margin-bottom: 25px;
+        } 
+
+        .banner-bottom {
+            margin-top: 40px;
+        }
+    }  
+}

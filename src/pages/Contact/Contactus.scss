@@ -1,0 +1,135 @@
+@import '../../sass/colors.scss';
+
+.contact-section {
+    margin-top: 140px;
+    padding: 40px 15px;
+    background: linear-gradient(135deg, #f0f6fb 0%, #e8eef7 100%);
+
+    @media (max-width: 768px) {
+        margin-top: 120px;
+        padding: 30px 12px;
+    }
+
+    @media (max-width: 480px) {
+        margin-top: 100px;
+        padding: 20px 10px;
+    }
+
+    .contact-hero {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 50px;
+        align-items: center;
+        max-width: 1400px;
+        margin: 0 auto;
+
+        @media (max-width: 1024px) {
+            grid-template-columns: 1fr;
+            gap: 40px;
+        }
+
+        @media (max-width: 768px) {
+            gap: 30px;
+        }
+
+        @media (max-width: 480px) {
+            gap: 20px;
+        }
+    }
+
+    .hero-content {
+        h1 {
+            font-size: 48px;
+            font-weight: 700;
+            color: #181945;
+            margin-bottom: 20px;
+            line-height: 1.2;
+            background: linear-gradient(135deg, #3f8dbc 0%, #2e6a94 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        p {
+            font-size: 16px;
+            color: #626675;
+            line-height: 1.8;
+            margin-bottom: 0;
+        }
+
+        @media (max-width: 1024px) {
+            h1 {
+                font-size: 40px;
+            }
+
+            p {
+                font-size: 15px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 28px;
+                margin-bottom: 15px;
+            }
+
+            p {
+                font-size: 13px;
+                line-height: 1.6;
+            }
+        }
+
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 24px;
+                margin-bottom: 12px;
+            }
+
+            p {
+                font-size: 12px;
+            }
+        }
+    }
+
+    .hero-image {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        img {
+            width: 100%;
+            height: auto;
+            max-width: 500px;
+            object-fit: contain;
+            filter: drop-shadow(0 10px 30px rgba(0, 0, 0, 0.1));
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @media (max-width: 1024px) {
+            img {
+                max-width: 90%;
+            }
+        }
+
+        @media (max-width: 768px) {
+            img {
+                max-width: 85%;
+            }
+        }
+
+        @media (max-width: 480px) {
+            img {
+                max-width: 100%;
+            }
+        }
+    }
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}

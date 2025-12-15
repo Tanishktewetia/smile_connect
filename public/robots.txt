@@ -1,0 +1,22 @@
+# https://www.robotstxt.org/robotstxt.html
+# Allow all bots to crawl the site
+User-agent: *
+Disallow:
+Allow: /
+
+# Specific crawlers
+User-agent: Googlebot
+Disallow:
+
+User-agent: Bingbot
+Disallow:
+
+# Slow crawlers
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+# Sitemap location
+Sitemap: https://smileconnect.vercel.app/sitemap.xml

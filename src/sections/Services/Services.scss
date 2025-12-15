@@ -1,0 +1,283 @@
+@import '../../sass/colors.scss';
+
+.service-section {
+    .service-title-text {
+        padding-top: 50px;
+        max-width: 600px;
+        margin: 0 0 0 auto;
+        font-weight: 500;
+        color: #626675;
+        line-height: 1.7;
+    }
+
+    .services-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 35px;
+        margin-bottom: 50px;
+    }
+
+    .service-card {
+        perspective: 1000px;
+        height: 100%;
+
+        .service-card-inner {
+            background: #ffffff;
+            border-radius: 24px;
+            padding: 0;
+            text-align: center;
+            height: 100%;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: 0 4px 15px rgba(24, 25, 69, 0.08);
+            border: 1px solid #f0f3f7;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+
+            &::before {
+                content: '';
+                position: absolute;
+                top: 0;
+                left: 0;
+                right: 0;
+                height: 5px;
+                background: linear-gradient(90deg, #3f8dbc 0%, #5aa3d0 100%);
+                transform: scaleX(0);
+                transform-origin: left;
+                transition: transform 0.4s ease;
+                z-index: 10;
+            }
+        }
+
+        &:hover .service-card-inner {
+            box-shadow: 0 16px 40px rgba(24, 25, 69, 0.15);
+            transform: translateY(-12px);
+            border-color: #e8eef7;
+
+            &::before {
+                transform: scaleX(1);
+            }
+
+            .service-icon-wrapper {
+                transform: scale(1.05);
+            }
+        }
+    }
+
+    .service-icon-wrapper {
+        width: 100%;
+        height: 280px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+        transition: all 0.4s ease;
+        background: #f5f5f5;
+
+        .service-icon {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+    }
+
+    .service-title {
+        font-size: 24px;
+        font-weight: 700;
+        color: #181945;
+        margin-bottom: 18px;
+        transition: color 0.3s ease;
+        padding: 30px 30px 0 30px;
+    }
+
+    .service-description {
+        font-size: 15px;
+        color: #626675;
+        line-height: 1.8;
+        margin-bottom: 25px;
+        min-height: 70px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0 30px;
+    }
+
+    .service-link {
+        color: $color-blue;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 14px;
+        transition: all 0.3s ease;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 0 30px 30px 30px;
+
+        svg {
+            font-size: 16px;
+            transition: transform 0.3s ease;
+        }
+
+        &:hover {
+            color: #2e6a94;
+
+            svg {
+                transform: translateX(3px);
+            }
+        }
+    }
+
+    .services-link {
+        margin: 30px 0;
+
+        a {
+            color: $color-blue;
+            text-decoration: none;
+            font-weight: 700;
+            background: #583fbc1e;
+            padding: 15px 25px;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            border-radius: 15px;
+            transition: all 0.3s ease;
+
+            svg {
+                font-size: 20px;
+            }
+
+            &:hover {
+                background: #583fbc30;
+                transform: translateY(-2px);
+            }
+        }
+    }
+}
+
+// Mobile Responsive
+@media (max-width: 575px) {
+    .service-section {
+        .service-title-text {
+            padding-top: 0;
+            margin-bottom: 15px;
+            font-size: 14px;
+        }
+
+        .services-grid {
+            grid-template-columns: 1fr;
+            gap: 25px;
+            margin-bottom: 30px;
+        }
+
+        .service-icon-wrapper {
+            height: 220px;
+        }
+
+        .service-title {
+            font-size: 20px;
+            margin-bottom: 15px;
+            padding: 25px 20px 0 20px;
+        }
+
+        .service-description {
+            font-size: 14px;
+            min-height: 60px;
+            margin-bottom: 20px;
+            padding: 0 20px;
+        }
+
+        .service-link {
+            padding: 0 20px 20px 20px;
+        }
+    }
+}
+
+// Tablet Responsive
+@media (min-width: 576px) and (max-width: 767px) {
+    .service-section {
+        .service-title-text {
+            padding-top: 0;
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+
+        .services-grid {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 28px;
+        }
+
+        .service-icon-wrapper {
+            height: 250px;
+        }
+
+        .service-title {
+            font-size: 21px;
+            padding: 25px 25px 0 25px;
+        }
+
+        .service-description {
+            padding: 0 25px;
+        }
+
+        .service-link {
+            padding: 0 25px 25px 25px;
+        }
+    }
+}
+
+// Medium Device Responsive
+@media (min-width: 768px) and (max-width: 991px) {
+    .service-section {
+        .service-title-text {
+            padding-top: 30px;
+            margin-bottom: 40px;
+        }
+
+        .services-grid {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 32px;
+        }
+
+        .service-icon-wrapper {
+            height: 270px;
+        }
+
+        .service-title {
+            font-size: 22px;
+            padding: 28px 28px 0 28px;
+        }
+
+        .service-description {
+            padding: 0 28px;
+        }
+
+        .service-link {
+            padding: 0 28px 28px 28px;
+        }
+    }
+}
+
+// Large Device Responsive
+@media (min-width: 992px) {
+    .service-section {
+        .services-grid {
+            grid-template-columns: repeat(4, 1fr);
+            gap: 35px;
+        }
+
+        .service-icon-wrapper {
+            height: 280px;
+        }
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+    .service-section {
+        .service-title-text {
+            padding-top: 0;
+            margin-bottom: 30px;
+        }
+    }
+}

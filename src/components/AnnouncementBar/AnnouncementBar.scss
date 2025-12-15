@@ -1,0 +1,129 @@
+.announcement-bar {
+    color: white;
+    padding: 8px 16px;
+    margin: 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 99998;
+    width: 100%;
+}
+
+.announcement-content {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+    flex-wrap: wrap;
+    font-size: 14px;
+}
+
+.announcement-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: white;
+    text-decoration: none;
+}
+
+.announcement-link {
+    &:hover {
+        text-decoration: underline;
+    }
+}
+
+.announcement-icon {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+    .announcement-bar {
+        padding: 6px 12px;
+    }
+
+    .announcement-content {
+        gap: 0;
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        font-size: 9px;
+    }
+
+    .announcement-item {
+        font-size: 9px;
+        gap: 4px;
+    }
+
+    .announcement-item:nth-child(2) {
+        display: none;
+    }
+
+    .announcement-icon {
+        width: 11px;
+        height: 11px;
+    }
+
+    .announcement-item span {
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+}
+
+@media (max-width: 576px) {
+    .announcement-bar {
+        padding: 4px 6px;
+    }
+
+    .announcement-content {
+        gap: 0;
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        font-size: 8px;
+    }
+
+    .announcement-item {
+        font-size: 8px;
+        gap: 3px;
+    }
+
+    .announcement-item:nth-child(2) {
+        display: none;
+    }
+
+    .announcement-icon {
+        width: 9px;
+        height: 9px;
+        margin-right: 2px;
+    }
+
+    .announcement-item span {
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+}
+
+@media (max-width: 480px) {
+    .announcement-bar {
+        padding: 3px 4px;
+    }
+
+    .announcement-content {
+        font-size: 7px;
+    }
+
+    .announcement-item {
+        font-size: 7px;
+        gap: 2px;
+    }
+
+    .announcement-icon {
+        width: 8px;
+        height: 8px;
+    }
+}

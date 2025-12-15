@@ -1,0 +1,215 @@
+@import '../../sass/colors.scss';
+
+.priority-section {
+    padding-top: 100px;
+    padding-bottom: 100px;
+
+    .photo-frame-wrapper {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-bottom: 40px;
+    }
+
+    .photo-frame {
+        position: relative;
+        width: 100%;
+        max-width: 420px;
+        aspect-ratio: 4/5;
+    }
+
+    .frame-border {
+        width: 100%;
+        height: 100%;
+        background: #ffffff;
+        border-radius: 28px;
+        padding: 30px;
+        box-shadow: 0 20px 60px rgba(24, 25, 69, 0.12);
+        position: relative;
+        z-index: 2;
+        border: 1px solid #f0f3f7;
+    }
+
+    .frame-inner {
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(135deg, #e8eef7 0%, #f5f9fc 100%);
+        border-radius: 20px;
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        border: 2px solid rgba(63, 141, 188, 0.1);
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        &::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 20% 30%, rgba(63, 141, 188, 0.08), transparent 50%),
+                radial-gradient(circle at 80% 70%, rgba(63, 141, 188, 0.05), transparent 50%);
+            border-radius: 20px;
+            pointer-events: none;
+        }
+    }
+
+    .frame-accent-top {
+        position: absolute;
+        top: -30px;
+        right: 30px;
+        width: 130px;
+        height: 130px;
+        background: linear-gradient(135deg, $color-blue, #5aa3d0);
+        border-radius: 28px;
+        opacity: 0.12;
+        z-index: 1;
+        transform: rotate(25deg);
+        box-shadow: 0 12px 30px rgba(63, 141, 188, 0.15);
+    }
+
+    .frame-accent-bottom {
+        position: absolute;
+        bottom: -25px;
+        left: 10px;
+        width: 140px;
+        height: 140px;
+        background: linear-gradient(135deg, #FADBE2, rgba(250, 219, 226, 0.5));
+        border-radius: 32px;
+        opacity: 0.15;
+        z-index: 1;
+        transform: rotate(-20deg);
+        box-shadow: 0 12px 30px rgba(250, 219, 226, 0.2);
+    }
+
+    .priority-text {
+        .section-title {
+            margin-bottom: 30px;
+
+            h2 {
+                max-width: inherit;
+            }
+        }
+
+        .theme-btn {
+            margin-top: 40px;
+        }
+    }
+}
+
+
+// Mobile Responsive
+@media (max-width: 575px) {
+    .priority-section {
+        padding-top: 60px;
+        padding-bottom: 60px;
+
+        .photo-frame {
+            max-width: 300px;
+            aspect-ratio: 4/5;
+        }
+
+        .frame-border {
+            padding: 20px;
+        }
+
+        .frame-accent-top {
+            width: 90px;
+            height: 90px;
+            top: -20px;
+            right: 10px;
+        }
+
+        .frame-accent-bottom {
+            width: 100px;
+            height: 100px;
+            bottom: -15px;
+            left: 0;
+        }
+
+        .priority-text {
+            .theme-btn {
+                margin-top: 30px;
+            }
+        }
+    }
+}
+
+@media (min-width: 576px) and (max-width: 767px) {
+    .priority-section {
+        padding-top: 80px;
+        padding-bottom: 80px;
+
+        .photo-frame {
+            max-width: 340px;
+        }
+
+        .frame-border {
+            padding: 25px;
+        }
+
+        .frame-accent-top {
+            width: 110px;
+            height: 110px;
+            top: -20px;
+            right: 15px;
+        }
+
+        .frame-accent-bottom {
+            width: 120px;
+            height: 120px;
+            bottom: -20px;
+            left: 0;
+        }
+    }
+}
+
+
+// Medium Device Responsive
+@media (min-width: 768px) and (max-width: 991px) {
+    .priority-section {
+        padding-top: 90px;
+        padding-bottom: 90px;
+
+        .photo-frame {
+            max-width: 360px;
+        }
+
+        .frame-border {
+            padding: 25px;
+        }
+
+        .frame-accent-top {
+            width: 120px;
+            height: 120px;
+            top: -25px;
+            right: 20px;
+        }
+
+        .frame-accent-bottom {
+            width: 130px;
+            height: 130px;
+            bottom: -20px;
+            left: 5px;
+        }
+    }
+}
+
+// Large Device Responsive
+@media (min-width: 992px) {
+    .priority-section {
+        .photo-frame {
+            max-width: 420px;
+        }
+    }
+} 
