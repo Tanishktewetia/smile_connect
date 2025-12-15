@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import Navbar from '../components/Navbar/Navbar';
 import Banner from '../sections/Banner/Banner';
 import Blogs from '../sections/Blogs/Blogs';
@@ -10,6 +10,9 @@ import Services from '../sections/Services/Services';
 import Testimonial from '../sections/Testimonial/Testimonial';
 
 const Home = () => {
+    useEffect(() => {
+        document.title = 'Smile Connect | Trusted Dental Care with Modern Technology';
+    }, []);
 
     return (
         <>

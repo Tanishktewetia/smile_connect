@@ -7,6 +7,7 @@ import BlogData from '../sections/Blogs/BlogData';
 
 const BlogsPage = () => {
     useEffect(() => {
+        document.title = 'Smile Connect Dental Blog | Oral Health Tips & Treatment Guides';
         window.scrollTo(0, 0);
     }, []);
     

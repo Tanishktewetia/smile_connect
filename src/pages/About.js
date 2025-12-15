@@ -12,6 +12,10 @@ const About = () => {
     const location = useLocation();
 
     useEffect(() => {
+        document.title = 'About Smile Connect | Expert Dentists & Patient-First Care';
+    }, []);
+
+    useEffect(() => {
         // Scroll to element if hash exists
         if (location.hash) {
             const element = document.getElementById(location.hash.substring(1));

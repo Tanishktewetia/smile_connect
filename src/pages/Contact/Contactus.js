@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import Navbar from '../../components/Navbar/Navbar';
 import './Contactus.scss';
 import ContactForm from '../../components/ContactForm/ContactForm';
@@ -7,6 +7,10 @@ import Footer from '../../sections/Footer/Footer';
 import contactHeroImage from '../../assets/contact/chill.png';
 
 const Contactus = () => {
+    useEffect(() => {
+        document.title = 'Contact Smile Connect | Book Your Dental Appointment Today';
+    }, []);
+
     return (
         <>
             <section className='contact-section'>

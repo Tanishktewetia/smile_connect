@@ -8,6 +8,7 @@ import ServiceDetails from '../sections/ServiceDetails/ServiceDetails';
 
 const Services = () => {
     useEffect(() => {
+        document.title = 'Dental Services at Smile Connect | Preventive, Cosmetic & Advanced Care';
         window.scrollTo(0, 0);
     }, []);
     return (
