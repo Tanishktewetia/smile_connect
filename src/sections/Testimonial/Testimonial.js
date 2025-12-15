@@ -54,14 +54,6 @@ const Testimonial = () => {
         return () => clearInterval(interval);
     }, [testimonails.length]);
 
-    const nextTestimonial = () => {
-        setCurrentIndex((prevIndex) => (prevIndex + 1) % testimonails.length);
-    };
-
-    const prevTestimonial = () => {
-        setCurrentIndex((prevIndex) => (prevIndex - 1 + testimonails.length) % testimonails.length);
-    };
-
     return (
         <section className='testimonial-section pt-100 pb-100' data-aos="fade-up" data-aos-duration="2000">
             <div className="container">

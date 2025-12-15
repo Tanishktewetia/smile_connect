@@ -54,7 +54,7 @@ const ServiceDetails = () => {
                                 <div className="service-content">
                                     <h3>{service.title}</h3>
                                     <p>{service.description}</p>
-                                    <a href="#" className="learn-more-btn">{service.link}</a>
+                                    <button className="learn-more-btn" style={{background: 'none', border: 'none', padding: 0, cursor: 'pointer'}}>{service.link}</button>
                                 </div>
                             </div>
                         </div>

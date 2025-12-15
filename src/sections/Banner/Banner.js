@@ -1,6 +1,5 @@
 import React from 'react';
 import './Banner.scss';
-import {Link} from 'react-router-dom';
 import bannerBg from '../../assets/banner/banner.png';
 import AppointmentForm from './AppointmentForm';
 import { FaPhoneAlt } from 'react-icons/fa';

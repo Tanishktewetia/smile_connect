@@ -1,4 +1,4 @@
-﻿import { faShield, faFileInvoiceDollar, faClinicMedical, faHeart } from '@fortawesome/free-solid-svg-icons';
+import { faShield, faFileInvoiceDollar, faClinicMedical, faHeart } from '@fortawesome/free-solid-svg-icons';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 
 const featuresData = [
