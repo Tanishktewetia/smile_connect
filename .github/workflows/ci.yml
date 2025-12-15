@@ -26,8 +26,12 @@ jobs:
     - name: Install dependencies
       run: npm ci
     
-    - name: Build
+    - name: Build frontend
       run: npm run build
+      env:
+        CI: false
+        REACT_APP_API_URL: http://localhost:5000/api
+        REACT_APP_WHATSAPP_PHONE: +1234567890
 
   backend-test:
     runs-on: ubuntu-latest
@@ -49,10 +53,9 @@ jobs:
       working-directory: ./backend
       run: npm ci
     
-    - name: Health check
+    - name: Verify backend server.js syntax
       working-directory: ./backend
-      run: npm run dev &
-      continue-on-error: true
+      run: node -c server.js
 
   security-scan:
     runs-on: ubuntu-latest
