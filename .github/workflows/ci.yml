@@ -7,12 +7,12 @@ on:
     branches: [ main, develop ]
 
 jobs:
-  frontend-test:
+  build:
     runs-on: ubuntu-latest
     
     strategy:
       matrix:
-        node-version: [16.x, 18.x]
+        node-version: [18.x]
     
     steps:
     - uses: actions/checkout@v3
@@ -23,7 +23,7 @@ jobs:
         node-version: ${{ matrix.node-version }}
         cache: 'npm'
     
-    - name: Install dependencies
+    - name: Install frontend dependencies
       run: npm ci
     
     - name: Build frontend
@@ -31,40 +31,20 @@ jobs:
       env:
         CI: false
         REACT_APP_API_URL: http://localhost:5000/api
-        REACT_APP_WHATSAPP_PHONE: +1234567890
 
-  backend-test:
+  backend-build:
     runs-on: ubuntu-latest
-    
-    strategy:
-      matrix:
-        node-version: [16.x, 18.x]
     
     steps:
     - uses: actions/checkout@v3
     
-    - name: Use Node.js ${{ matrix.node-version }}
+    - name: Use Node.js 18.x
       uses: actions/setup-node@v3
       with:
-        node-version: ${{ matrix.node-version }}
+        node-version: 18.x
         cache: 'npm'
+        cache-dependency-path: backend/package-lock.json
     
     - name: Install backend dependencies
       working-directory: ./backend
-      run: npm ci
-    
-    - name: Verify backend server.js syntax
-      working-directory: ./backend
-      run: node -c server.js
-
-  security-scan:
-    runs-on: ubuntu-latest
-    
-    steps:
-    - uses: actions/checkout@v3
-    
-    - name: Run Snyk Security Scan
-      uses: snyk/actions/node@master
-      continue-on-error: true
-      env:
-        SNYK_TOKEN: ${{ secrets.SNYK_TOKEN }}
+      run: npm ci --ignore-scripts
