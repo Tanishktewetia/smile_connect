@@ -64,7 +64,7 @@ const Faq = () => {
     };
 
     return (
-        <section className='faq-section' data-aos="fade-up" data-aos-duration="2000">
+        <section className='faq-section'>
             <div className="container">
                 <div className="faq-header text-center">
                     <SectionTitle

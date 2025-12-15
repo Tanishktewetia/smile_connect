@@ -37,7 +37,7 @@ const Emergency = () => {
     ];
 
     return (
-        <section className='emergency-section' data-aos="fade-up" data-aos-duration="2000">
+        <section className='emergency-section'>
             <div className="container">
                 <div className="emergency-header text-center mb-80">
                     <SectionTitle 

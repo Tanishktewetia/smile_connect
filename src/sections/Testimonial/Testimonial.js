@@ -55,7 +55,7 @@ const Testimonial = () => {
     }, [testimonails.length]);
 
     return (
-        <section className='testimonial-section pt-100 pb-100' data-aos="fade-up" data-aos-duration="2000">
+        <section className='testimonial-section pt-100 pb-100'>
             <div className="container">
                 <div className="testimonial-header text-center mb-80">
                     <SectionTitle 

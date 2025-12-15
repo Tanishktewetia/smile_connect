@@ -13,7 +13,7 @@ const Banner = () => {
                     <div className="container">
                         <div className="row">
                             <div className="col-lg-6">
-                                <div className="banner-text" data-aos="fade-up" data-aos-duration="2000">
+                                <div className="banner-text">
                                     <h1>Modern Care for Every Smile.</h1>
                                     <p>Experience exceptional dental care with our team of experienced professionals. We provide comprehensive treatments to keep your smile healthy and beautiful.</p>
 
@@ -32,7 +32,7 @@ const Banner = () => {
                             </div>
 
                             <div className="col-lg-6">
-                                <div className="banner-img-area" data-aos="fade-up" data-aos-duration="2000" data-aos-delay="500">
+                                <div className="banner-img-area" data-aos-delay="500">
                                     <AppointmentForm />
                                 </div>
                             </div>

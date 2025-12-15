@@ -6,7 +6,7 @@ import './Priority.scss';
 
 const Priority = () => {
     return (
-        <section className='priority-section' data-aos="fade-up" data-aos-duration="2000">
+        <section className='priority-section'>
             <div className="container">
                 <div className="row align-items-center">
                     <div className="col-lg-5 col-md-6">

@@ -4,7 +4,7 @@ import SectionTitle from '../../components/SectionTitle/SectionTitle';
 
 const Safety = () => {
     return (
-        <section className='safety-section' data-aos="fade-up" data-aos-duration="2000">
+        <section className='safety-section'>
             <div className="container">
                 <div className="safety-header text-center">
                     <SectionTitle 

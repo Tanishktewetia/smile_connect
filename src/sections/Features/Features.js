@@ -5,7 +5,7 @@ import featuresData from './FeaturesData';
 
 const Features = () => {
     return (
-        <section className='features-section pt-100 pb-100' data-aos="fade-up" data-aos-duration="2000">
+        <section className='features-section pt-100 pb-100'>
             <div className="container">
                 <div className="features-header text-center mb-80">
                     <SectionTitle 
