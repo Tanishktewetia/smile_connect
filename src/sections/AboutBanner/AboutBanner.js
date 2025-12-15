@@ -20,7 +20,7 @@ const AboutBanner = () => {
 We focus on prevention, precision, and transparency—so every patient understands their care and feels confident in every decision. Our goal is simple: protect your oral health and help you maintain a healthy, confident smile for life.</p>
 
                                     <div className="theme-btn">
-                                        <Link to='/'>Contact Us</Link>
+                                        <Link to='/contact'>Contact Us</Link>
                                     </div>
                                 </div>
                             </div>
