@@ -1,4 +1,5 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useRef } from 'react';
+import { useLocation } from 'react-router-dom';
 import Navbar from '../../components/Navbar/Navbar';
 import './Contactus.scss';
 import ContactForm from '../../components/ContactForm/ContactForm';
@@ -7,9 +8,20 @@ import Footer from '../../sections/Footer/Footer';
 import contactHeroImage from '../../assets/contact/chill.png';
 
 const Contactus = () => {
+    const location = useLocation();
+    const contactFormRef = useRef(null);
+
     useEffect(() => {
         document.title = 'Contact Smile Connect | Book Your Dental Appointment Today';
     }, []);
+
+    useEffect(() => {
+        if (location.state?.scrollToForm && contactFormRef.current) {
+            setTimeout(() => {
+                contactFormRef.current.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }, 300);
+        }
+    }, [location]);
 
     return (
         <>
@@ -27,7 +39,9 @@ const Contactus = () => {
                     </div>
                 </div>
             </section>
-            <ContactForm />
+            <div ref={contactFormRef}>
+                <ContactForm />
+            </div>
             <LocationMap />
             <Footer />
         </>

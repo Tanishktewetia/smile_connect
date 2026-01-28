@@ -41,10 +41,18 @@
         margin-bottom: 0;
     }
     
+    .banner-paragraph {
+        @media (max-width: 575px) {
+            display: none;
+        }
+    }
+    
     .banner-bottom {
         margin-top: 30px;
         display: flex;
         justify-content: flex-start;
+        align-items: center;
+        gap: 20px;
 
         .banner-call {
             display: flex;
@@ -98,6 +106,27 @@
             }
         }
     }
+    
+    .book-now-btn {
+        display: none;
+        background: #faef27;
+        color: #3f8dbc;
+        border: none;
+        padding: 12px 30px;
+        font-size: 14px;
+        font-weight: 700;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        
+        &:hover {
+            background: #fff;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(250, 239, 39, 0.3);
+        }
+    }
 }
 
 .banner-img-area {
@@ -113,7 +142,7 @@
     // Banner CSS
     .banner-section {
         height: 100%;
-        margin-top: 120px;
+        margin-top: 70px;
     }
     .banner-img-area {
         .banner-img {
@@ -133,19 +162,26 @@
         .banner-bottom {
             margin-top: 40px;
             margin-bottom: 30px;
-            display: block;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
     
             .theme-btn {
                 margin-right: 0px;
-                margin-bottom: 20px;
+                margin-bottom: 0;
                 
                 a {
                     padding: 15px 20px;
                 }
             }
+            
+            .book-now-btn {
+                display: block;
+            }
     
             .banner-call {
-                justify-content: center;
+                justify-content: flex-start;
 
                 .call-text {
                     text-align: left;
@@ -167,7 +203,7 @@
     // Banner CSS
     .banner-section {
         height: 100%;
-        margin-top: 110px
+        margin-top: 80px
     }
     .banner-img-area {
         .banner-img {
@@ -187,19 +223,26 @@
         .banner-bottom {
             margin-top: 40px;
             margin-bottom: 30px;
-            display: block;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 15px;
     
             .theme-btn {
                 margin-right: 0px;
-                margin-bottom: 20px;
+                margin-bottom: 0;
                 
                 a {
                     padding: 15px 20px;
                 }
             }
+            
+            .book-now-btn {
+                display: block;
+            }
     
             .banner-call {
-                justify-content: center;
+                justify-content: flex-start;
 
                 .call-text {
                     text-align: left;
