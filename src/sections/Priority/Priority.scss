@@ -40,7 +40,7 @@
         align-items: center;
         justify-content: center;
         position: relative;
-        border: 2px solid rgba(63, 141, 188, 0.1);
+        border: 2px solid rgba(43, 119, 168, 0.1);
 
         img {
             width: 100%;
@@ -57,8 +57,8 @@
             right: 0;
             bottom: 0;
             background: 
-                radial-gradient(circle at 20% 30%, rgba(63, 141, 188, 0.08), transparent 50%),
-                radial-gradient(circle at 80% 70%, rgba(63, 141, 188, 0.05), transparent 50%);
+                radial-gradient(circle at 20% 30%, rgba(43, 119, 168, 0.08), transparent 50%),
+                radial-gradient(circle at 80% 70%, rgba(43, 119, 168, 0.05), transparent 50%);
             border-radius: 20px;
             pointer-events: none;
         }
@@ -75,7 +75,7 @@
         opacity: 0.12;
         z-index: 1;
         transform: rotate(25deg);
-        box-shadow: 0 12px 30px rgba(63, 141, 188, 0.15);
+        box-shadow: 0 12px 30px rgba(43, 119, 168, 0.15);
     }
 
     .frame-accent-bottom {
@@ -84,12 +84,12 @@
         left: 10px;
         width: 140px;
         height: 140px;
-        background: linear-gradient(135deg, #FADBE2, rgba(250, 219, 226, 0.5));
+        background: linear-gradient(135deg, #E8F3FA, rgba(232, 243, 250, 0.5));
         border-radius: 32px;
         opacity: 0.15;
         z-index: 1;
         transform: rotate(-20deg);
-        box-shadow: 0 12px 30px rgba(250, 219, 226, 0.2);
+        box-shadow: 0 12px 30px rgba(232, 243, 250, 0.2);
     }
 
     .priority-text {

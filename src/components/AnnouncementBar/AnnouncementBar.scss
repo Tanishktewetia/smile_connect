@@ -1,4 +1,7 @@
+@import '../../sass/colors.scss';
+
 .announcement-bar {
+    background-color: $color-blue;
     color: white;
     padding: 8px 16px;
     margin: 0;

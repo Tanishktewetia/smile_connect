@@ -82,7 +82,7 @@
         font-weight: 700;
         color: #181945;
         margin-bottom: 4px;
-        background: linear-gradient(135deg, #3f8dbc 0%, #2e6a94 100%);
+        background: linear-gradient(135deg, #2B77A8 0%, #1F5A80 100%);
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
         background-clip: text;
@@ -185,19 +185,19 @@
 
             &:focus {
                 outline: none;
-                border-color: #3f8dbc;
-                box-shadow: 0 0 0 2px rgba(63, 141, 188, 0.08);
+                border-color: #2B77A8;
+                box-shadow: 0 0 0 2px rgba(43, 119, 168, 0.08);
                 background: white;
             }
 
             &:hover {
-                border-color: #3f8dbc;
+                border-color: #2B77A8;
             }
         }
 
         select {
             appearance: none;
-            background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%233f8dbc' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+            background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232B77A8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
             background-repeat: no-repeat;
             background-position: right 6px center;
             background-size: 16px;
@@ -219,11 +219,11 @@
             }
 
             &::-webkit-scrollbar-thumb {
-                background: #3f8dbc;
+                background: #2B77A8;
                 border-radius: 10px;
 
                 &:hover {
-                    background: #2e6a94;
+                    background: #1F5A80;
                 }
             }
         }
@@ -285,19 +285,19 @@
                 }
 
                 input[type="radio"]:checked + span {
-                    background: linear-gradient(135deg, #3f8dbc 0%, #2e6a94 100%);
+                    background: linear-gradient(135deg, #2B77A8 0%, #1F5A80 100%);
                     color: white;
-                    border-color: #3f8dbc;
-                    box-shadow: 0 2px 6px rgba(63, 141, 188, 0.2);
+                    border-color: #2B77A8;
+                    box-shadow: 0 2px 6px rgba(43, 119, 168, 0.2);
                     transform: translateY(-1px);
                 }
 
                 input[type="radio"]:focus + span {
-                    border-color: #3f8dbc;
+                    border-color: #2B77A8;
                 }
 
                 &:hover span {
-                    border-color: #3f8dbc;
+                    border-color: #2B77A8;
                 }
             }
         }
@@ -307,7 +307,7 @@
 .submit-btn {
     width: 100%;
     padding: 10px 18px;
-    background: linear-gradient(135deg, #3f8dbc 0%, #2e6a94 100%);
+    background: linear-gradient(135deg, #2B77A8 0%, #1F5A80 100%);
     color: white;
     border: none;
     border-radius: 6px;
@@ -318,11 +318,11 @@
     text-transform: uppercase;
     letter-spacing: 0.6px;
     margin-top: 15px;
-    box-shadow: 0 2px 8px rgba(63, 141, 188, 0.2);
+    box-shadow: 0 2px 8px rgba(43, 119, 168, 0.2);
 
     &:hover {
         transform: translateY(-1px);
-        box-shadow: 0 4px 12px rgba(63, 141, 188, 0.3);
+        box-shadow: 0 4px 12px rgba(43, 119, 168, 0.3);
     }
 
     &:active {
@@ -384,7 +384,7 @@
         background: white;
         border-radius: 10px;
         transition: all 0.3s ease;
-        border-left: 4px solid #3f8dbc;
+        border-left: 4px solid #2B77A8;
         width: 100%;
         box-sizing: border-box;
 
@@ -401,14 +401,14 @@
         }
 
         &:hover {
-            box-shadow: 0 3px 10px rgba(63, 141, 188, 0.15);
+            box-shadow: 0 3px 10px rgba(43, 119, 168, 0.15);
             transform: translateY(-2px);
         }
 
         .info-icon {
             width: 40px;
             height: 40px;
-            background: linear-gradient(135deg, #3f8dbc 0%, #2e6a94 100%);
+            background: linear-gradient(135deg, #2B77A8 0%, #1F5A80 100%);
             border-radius: 8px;
             display: flex;
             align-items: center;
@@ -437,13 +437,13 @@
                 line-height: 1.5;
 
                 a {
-                    color: #3f8dbc;
+                    color: #2B77A8;
                     text-decoration: none;
                     font-weight: 600;
                     transition: color 0.3s ease;
 
                     &:hover {
-                        color: #2e6a94;
+                        color: #1F5A80;
                     }
                 }
             }

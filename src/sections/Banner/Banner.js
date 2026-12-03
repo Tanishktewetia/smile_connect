@@ -4,6 +4,7 @@ import bannerBg from '../../assets/banner/banner.png';
 import AppointmentForm from './AppointmentForm';
 import { FaPhoneAlt } from 'react-icons/fa';
 import { useNavigate } from 'react-router-dom';
+import CLINIC from '../../config/clinic';
 
 const Banner = () => {
     const navigate = useNavigate();
@@ -20,7 +21,7 @@ const Banner = () => {
                         <div className="row">
                             <div className="col-lg-6">
                                 <div className="banner-text">
-                                    <h1>Modern Care for Every Smile.</h1>
+                                    <h1>Modern Care for <span className="highlight">Every Smile.</span></h1>
                                     <p className="banner-paragraph">Experience exceptional dental care with our team of experienced professionals. We provide comprehensive treatments to keep your smile healthy and beautiful.</p>
 
                                     <div className="banner-bottom">
@@ -30,7 +31,7 @@ const Banner = () => {
                                             </div>
                                             <div className='call-text'>
                                                 <p>Dental 24H Emergency</p>
-                                                <h6>+91 1234567890</h6>
+                                                <h6><a href={CLINIC.phone.href}>{CLINIC.phone.display}</a></h6>
                                             </div>
                                         </div>
                                         <button className="book-now-btn" onClick={handleBookNow}>Book Now</button>
@@ -39,7 +40,7 @@ const Banner = () => {
                             </div>
 
                             <div className="col-lg-6">
-                                <div className="banner-img-area" data-aos-delay="500">
+                                <div className="banner-img-area">
                                     <AppointmentForm />
                                 </div>
                             </div>

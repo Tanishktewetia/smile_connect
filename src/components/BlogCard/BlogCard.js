@@ -9,7 +9,7 @@ const BlogCard = ({blog}) => {
         <div className='col-lg-4 col-md-6 col-sm-6'>
             <div className="blog-card">
                 <div className="blog-img">
-                    <img src={img} alt="blog"/>
+                    <img loading="lazy" decoding="async" src={img} alt="blog"/>
                     <div className="date">
                         <h6>{day}</h6>
                         <p>{month}</p>

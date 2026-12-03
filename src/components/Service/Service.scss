@@ -17,7 +17,7 @@
         left: 0;
         right: 0;
         height: 4px;
-        background: linear-gradient(90deg, #3f8dbc 0%, #5aa3d0 100%);
+        background: linear-gradient(90deg, #2B77A8 0%, #5aa3d0 100%);
         transform: scaleX(0);
         transform-origin: left;
         transition: transform 0.4s ease;
@@ -69,7 +69,7 @@
                 transition: color 0.3s ease;
 
                 &:hover {
-                    color: #3f8dbc;
+                    color: #2B77A8;
                 }
             }
         }

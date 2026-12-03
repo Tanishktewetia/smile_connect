@@ -42,7 +42,7 @@
                 left: 0;
                 right: 0;
                 height: 5px;
-                background: linear-gradient(90deg, #3f8dbc 0%, #5aa3d0 100%);
+                background: linear-gradient(90deg, #2B77A8 0%, #5aa3d0 100%);
                 transform: scaleX(0);
                 transform-origin: left;
                 transition: transform 0.4s ease;
@@ -121,7 +121,7 @@
         }
 
         &:hover {
-            color: #2e6a94;
+            color: #1F5A80;
 
             svg {
                 transform: translateX(3px);
@@ -136,7 +136,7 @@
             color: $color-blue;
             text-decoration: none;
             font-weight: 700;
-            background: #583fbc1e;
+            background: #2B77A81e;
             padding: 15px 25px;
             display: inline-flex;
             align-items: center;
@@ -149,7 +149,7 @@
             }
 
             &:hover {
-                background: #583fbc30;
+                background: #2B77A830;
                 transform: translateY(-2px);
             }
         }

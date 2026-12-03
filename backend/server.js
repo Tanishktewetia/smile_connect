@@ -9,13 +9,19 @@ const app = express();
 const PORT = process.env.PORT || 5000;
 
 // Middleware
-app.use(morgan('dev'));
-app.use(cors({
-    origin: ['http://localhost:3000', 'http://localhost:3001', 'http://192.168.1.35:3001'],
-    credentials: true
-}));
-app.use(express.json());
-app.use(express.urlencoded({ extended: true }));
+if (process.env.NODE_ENV !== 'test') {
+    app.use(morgan('dev'));
+}
+// Allowed browser origins, comma-separated, e.g. "https://smileconnect.vercel.app,http://localhost:3000"
+const allowedOrigins = (process.env.CORS_ORIGIN || 'http://localhost:3000,http://localhost:3001')
+    .split(',')
+    .map((origin) => origin.trim())
+    .filter(Boolean);
+
+app.disable('x-powered-by');
+app.use(cors({ origin: allowedOrigins }));
+app.use(express.json({ limit: '20kb' }));
+app.use(express.urlencoded({ extended: true, limit: '20kb' }));
 
 // Health check endpoint
 app.get('/health', (req, res) => {
@@ -35,9 +41,13 @@ app.use((err, req, res, next) => {
     });
 });
 
-// Start server
-app.listen(PORT, () => {
-    console.log(`✅ Backend server running on http://localhost:${PORT}`);
-    console.log(`🔗 Health check: http://localhost:${PORT}/health`);
-    console.log(`📝 API Endpoint: http://localhost:${PORT}/api/appointments`);
-});
+// Start the server only when run directly (not when imported by tests)
+if (require.main === module) {
+    app.listen(PORT, () => {
+        console.log(`✅ Backend server running on http://localhost:${PORT}`);
+        console.log(`🔗 Health check: http://localhost:${PORT}/health`);
+        console.log(`📝 API Endpoint: http://localhost:${PORT}/api/appointments`);
+    });
+}
+
+module.exports = app;

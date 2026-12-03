@@ -3,6 +3,7 @@ import './Appointment.scss';
 import SectionTitle from '../../components/SectionTitle/SectionTitle';
 import {AiFillHome} from "react-icons/ai";
 import ContactForm from '../../components/ContactForm/ContactForm';
+import CLINIC from '../../config/clinic';
 
 const Appointment = () => {
 
@@ -18,7 +19,7 @@ const Appointment = () => {
 
                             <div className="location-name">
                                 <AiFillHome />
-                                <p>35 West Dental Street California 1004</p>
+                                <p>{CLINIC.address}</p>
                             </div>
                         </div>
                     </div>
@@ -26,8 +27,8 @@ const Appointment = () => {
                         <div className="appointment-form-area">
                             <SectionTitle 
                             subTitle="BOOK APPOINTMENT"
-                            title="Care at Dentalist is pleasure"
-                            description="Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual"/>
+                            title="Care at Smile Connect is a pleasure"
+                            description="Pick a time that suits you and we will confirm your visit by phone or email within one working day."/>
 
                             <ContactForm />
                         </div>

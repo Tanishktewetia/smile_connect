@@ -11,7 +11,7 @@ const Features = () => {
                     <SectionTitle 
                         subTitle="Features" 
                         title="Specialized care through experiences" 
-                        description="Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual mockups."
+                        description="Gentle, evidence-based dentistry from a team that takes the time to explain every option, so you always know what comes next."
                     />
                 </div>
 

@@ -29,11 +29,11 @@ const Contactus = () => {
                 <Navbar />
                 <div className="container">
                     <div className="contact-hero">
-                        <div className="hero-content" data-aos="fade-right" data-aos-duration="2000">
+                        <div className="hero-content">
                             <h1>Contact Us</h1>
                             <p>Get in touch with our dental team for appointments, questions, or urgent dental concerns. We're here to help and will respond promptly.</p>
                         </div>
-                        <div className="hero-image" data-aos="fade-left" data-aos-duration="2000">
+                        <div className="hero-image">
                             <img src={contactHeroImage} alt="Relaxed Dental Care" />
                         </div>
                     </div>

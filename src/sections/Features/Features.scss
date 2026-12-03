@@ -12,8 +12,8 @@
 
             span {
                 display: inline-block;
-                background: rgba(63, 141, 188, 0.1);
-                color: #3f8dbc;
+                background: rgba(43, 119, 168, 0.1);
+                color: #2B77A8;
                 padding: 8px 16px;
                 border-radius: 20px;
                 font-weight: 600;
@@ -68,7 +68,7 @@
             left: 0;
             right: 0;
             height: 4px;
-            background: linear-gradient(90deg, #3f8dbc 0%, #5aa3d0 100%);
+            background: linear-gradient(90deg, #2B77A8 0%, #5aa3d0 100%);
             transform: scaleX(0);
             transform-origin: left;
             transition: transform 0.4s ease;
@@ -121,7 +121,7 @@
             position: relative;
             z-index: 1;
             font-size: 44px;
-            color: #3f8dbc;
+            color: #2B77A8;
             transition: all 0.4s ease;
             display: flex;
             align-items: center;

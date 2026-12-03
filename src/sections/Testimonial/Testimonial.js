@@ -128,6 +128,8 @@ const Testimonial = () => {
                             <button
                                 key={index}
                                 className={`indicator ${index === currentIndex ? 'active' : ''}`}
+                                aria-label={`Show testimonials page ${index + 1}`}
+                                aria-current={index === currentIndex ? "true" : undefined}
                                 onClick={() => setCurrentIndex(index)}
                             ></button>
                         ))}

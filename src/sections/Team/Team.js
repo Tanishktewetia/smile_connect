@@ -35,13 +35,12 @@ const Team = () => {
                     <div className="col-lg-7">
                         <SectionTitle 
                             subTitle="Meet our Team"
-                            title="Get to know the dentalist
-                            dental Team"
+                            title="Get to know the Smile Connect dental team"
                         />
                     </div>
 
                     <div className="col-lg-5">
-                        <p className='pt-5'>Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual mockups.</p>
+                        <p className='pt-5'>Our dentists, hygienists and front-desk team work together so every visit feels calm, unhurried and clearly explained.</p>
                     </div>
                 </div>
 
@@ -51,7 +50,7 @@ const Team = () => {
                             <div className="col-lg-3 col-sm-6">
                                 <div className="team-card">
                                     <div className="team-img">
-                                        <img src={team.img} alt="" />
+                                        <img loading="lazy" decoding="async" src={team.img} alt="" />
                                     </div>
                                     <h3>{team.name}</h3>
                                 </div>

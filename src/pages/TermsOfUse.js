@@ -2,6 +2,7 @@ import React from 'react';
 import Navbar from '../components/Navbar/Navbar';
 import Footer from '../sections/Footer/Footer';
 import './LegalPages.scss';
+import CLINIC from '../config/clinic';
 
 const TermsOfUse = () => {
     return (
@@ -99,9 +100,9 @@ const TermsOfUse = () => {
                                 If you have questions about these Terms of Use, please contact us:
                             </p>
                             <ul>
-                                <li><strong>Email:</strong> info@smileconnectdental.com</li>
-                                <li><strong>Phone:</strong> (123) 456-7890</li>
-                                <li><strong>Address:</strong> 123 Dental Street, Your City, State 12345</li>
+                                <li><strong>Email:</strong> {CLINIC.email}</li>
+                                <li><strong>Phone:</strong> {CLINIC.phone.display}</li>
+                                <li><strong>Address:</strong> {CLINIC.address}</li>
                             </ul>
                         </div>
                     </div>

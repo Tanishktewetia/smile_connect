@@ -15,7 +15,7 @@ const BlogsPage = () => {
         <>
             <Navbar />
             <PageTitle />
-            <section className='pb-70' data-aos="fade-up" data-aos-duration="2000">
+            <section className='pb-70'>
                 <div className="container">
                     <div className="row">
                         {

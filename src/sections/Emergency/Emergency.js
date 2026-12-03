@@ -4,6 +4,7 @@ import SectionTitle from '../../components/SectionTitle/SectionTitle';
 import { Link } from 'react-router-dom';
 import { faClock, faHeartbeat, faTooth, faBolt } from '@fortawesome/free-solid-svg-icons';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import CLINIC from '../../config/clinic';
 
 const Emergency = () => {
     const scrollToBanner = () => {
@@ -71,7 +72,7 @@ const Emergency = () => {
                             >
                                 Book Emergency Appointment
                             </Link>
-                            <a href="tel:(123) 456-7890" className="btn-secondary">Call Now</a>
+                            <a href={CLINIC.phone.href} className="btn-secondary">Call Now</a>
                         </div>
                     </div>
                 </div>
