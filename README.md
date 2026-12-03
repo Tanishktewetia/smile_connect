@@ -46,11 +46,17 @@ npm start                 # http://localhost:3000
 # Backend (in a second terminal)
 cd backend
 npm install
-cp .env.example .env      # add your Supabase URL and key
+cp .env.example .env      # add SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY, ADMIN_API_TOKEN
 npm run dev
 ```
 
 Create the `appointments` table by running `backend/sql/Schema.sql` in the Supabase SQL editor.
+
+For production, set `REACT_APP_API_URL` in Vercel to the deployed backend URL, and set `CORS_ORIGIN` on the backend to the site URL. `GET /api/appointments` returns patient data, so it requires `Authorization: Bearer <ADMIN_API_TOKEN>`.
+
+## CI
+
+Every pull request and push to `main` runs `.github/workflows/ci.yml`: a gitleaks secret scan of the full history, frontend tests and a strict build (lint warnings fail it), and backend API tests with a dependency audit. Vercel deploys a preview for each pull request and production from `main`.
 
 ## License
 

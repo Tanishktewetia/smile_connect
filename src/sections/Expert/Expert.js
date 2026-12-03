@@ -2,7 +2,7 @@ import React from 'react';
 import './Expert.scss';
 import SectionTitle from '../../components/SectionTitle/SectionTitle';
 import { BsFillCheckCircleFill } from "react-icons/bs";
-import expertImg from '../../assets/expert.png';
+import expertImg from '../../assets/expert.jpg';
 
 const Expert = () => {
     return (
@@ -35,7 +35,7 @@ const Expert = () => {
                     </div>
                     <div className="col-lg-6 col-md-6">
                         <div className="expert-img">
-                            <img src={expertImg} alt="expert" />
+                            <img loading="lazy" decoding="async" src={expertImg} alt="The Smile Connect Dental team" />
                         </div>
                     </div>
                 </div>

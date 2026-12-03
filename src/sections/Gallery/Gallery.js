@@ -15,37 +15,37 @@ const Gallery = () => {
                 <SectionTitle 
                     subTitle="Gallery"
                     title="Some proof about our services for you"
-                    description="Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual mockups."
+                    description="A look inside our clinic and the treatment rooms where our patients are cared for."
                 />
                 <div className="row">
                     <div className="col-md-5 col-sm-6">
                         <div className="gallery-img">
-                            <img src={imgOne} alt="gallery" />
+                            <img loading="lazy" decoding="async" src={imgOne} alt="gallery" />
                         </div>
                     </div>
                     <div className="col-md-3 col-sm-6">
                         <div className="gallery-img">
-                            <img src={imgTwo} alt="gallery" />
+                            <img loading="lazy" decoding="async" src={imgTwo} alt="gallery" />
                         </div>
                     </div>
                     <div className="col-md-4 col-sm-6">
                         <div className="gallery-img">
-                            <img src={imgThree} alt="gallery" />
+                            <img loading="lazy" decoding="async" src={imgThree} alt="gallery" />
                         </div>
                     </div>
                     <div className="col-md-3 col-sm-6">
                         <div className="gallery-img">
-                            <img src={imgFour} alt="gallery" />
+                            <img loading="lazy" decoding="async" src={imgFour} alt="gallery" />
                         </div>
                     </div>
                     <div className="col-md-4 col-sm-6">
                         <div className="gallery-img">
-                            <img src={imgFive} alt="gallery" />
+                            <img loading="lazy" decoding="async" src={imgFive} alt="gallery" />
                         </div>
                     </div>
                     <div className="col-md-5 col-sm-6">
                         <div className="gallery-img">
-                            <img src={imgSix} alt="gallery" />
+                            <img loading="lazy" decoding="async" src={imgSix} alt="gallery" />
                         </div>
                     </div>
                 </div>

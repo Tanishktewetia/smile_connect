@@ -25,7 +25,7 @@ const Services = () => {
                             <div key={index} className="service-card">
                                 <div className="service-card-inner">
                                     <div className="service-icon-wrapper">
-                                        <img src={singleService.icon} alt={singleService.title} className="service-icon"/>
+                                        <img loading="lazy" decoding="async" src={singleService.icon} alt={singleService.title} className="service-icon"/>
                                     </div>
                                     <h3 className="service-title">{singleService.title}</h3>
                                     <p className="service-description">{singleService.description}</p>

@@ -24,7 +24,7 @@
                 transform: translateX(-50%);
                 width: 80px;
                 height: 4px;
-                background: linear-gradient(90deg, #3f8dbc 0%, #5aa3d0 100%);
+                background: linear-gradient(90deg, #2B77A8 0%, #5aa3d0 100%);
                 border-radius: 2px;
             }
         }
@@ -51,7 +51,7 @@
             }
 
             .learn-more-btn {
-                background: linear-gradient(135deg, #3f8dbc 0%, #2e6a94 100%);
+                background: linear-gradient(135deg, #2B77A8 0%, #1F5A80 100%);
                 color: #ffffff;
             }
         }
@@ -69,7 +69,7 @@
                 left: 0;
                 right: 0;
                 bottom: 0;
-                background: linear-gradient(135deg, rgba(63, 141, 188, 0.15) 0%, rgba(46, 106, 148, 0.15) 100%);
+                background: linear-gradient(135deg, rgba(43, 119, 168, 0.15) 0%, rgba(46, 106, 148, 0.15) 100%);
                 opacity: 0;
                 transition: opacity 0.3s ease;
                 z-index: 1;
@@ -114,11 +114,11 @@
                 display: inline-block;
                 font-size: 13px;
                 font-weight: 600;
-                color: #3f8dbc;
+                color: #2B77A8;
                 text-decoration: none;
                 padding: 10px 20px;
                 border-radius: 6px;
-                background: rgba(63, 141, 188, 0.1);
+                background: rgba(43, 119, 168, 0.1);
                 transition: all 0.3s ease;
                 cursor: pointer;
 

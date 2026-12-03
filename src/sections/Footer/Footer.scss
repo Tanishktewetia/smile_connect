@@ -4,9 +4,24 @@
 footer {
     background: $color-black;
 
+    // Muted text on the navy background, kept above WCAG AA contrast.
+    p {
+        color: #B8BCD3;
+    }
+
+    a:focus-visible {
+        outline: 2px solid $color-blue-light;
+        outline-offset: 3px;
+        border-radius: 4px;
+    }
+
     .footer-logo {
         margin-bottom: 30px;
         max-width: 200px;
+        background: $color-white;
+        padding: 12px 18px;
+        border-radius: 14px;
+        display: inline-block;
     }
 
     .social-logo {

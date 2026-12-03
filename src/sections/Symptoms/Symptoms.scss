@@ -2,7 +2,7 @@
 
 .symptoms-section {
     padding: 80px 0;
-    background: #FADBE2;
+    background: #E8F3FA;
     position: relative;
     overflow: hidden;
 
@@ -55,14 +55,14 @@
                 transform: translateX(-50%);
                 width: 100px;
                 height: 4px;
-                background: linear-gradient(90deg, #3f8dbc 0%, #5aa3d0 100%);
+                background: linear-gradient(90deg, #2B77A8 0%, #5aa3d0 100%);
                 border-radius: 2px;
             }
         }
 
         .symptoms-subtitle {
             font-size: 18px;
-            color: #3f8dbc;
+            color: #2B77A8;
             font-weight: 600;
             margin: 30px 0 0 0;
             text-transform: uppercase;
@@ -102,7 +102,7 @@
             left: 0;
             right: 0;
             height: 4px;
-            background: linear-gradient(90deg, #3f8dbc 0%, #5aa3d0 100%);
+            background: linear-gradient(90deg, #2B77A8 0%, #5aa3d0 100%);
             transform: scaleX(0);
             transform-origin: left;
             transition: transform 0.4s ease;
@@ -111,7 +111,7 @@
         &:hover {
             transform: translateY(-15px);
             box-shadow: 0 16px 35px rgba(24, 25, 69, 0.15);
-            border-color: rgba(63, 141, 188, 0.1);
+            border-color: rgba(43, 119, 168, 0.1);
 
             &::before {
                 transform: scaleX(1);
@@ -121,13 +121,13 @@
                 transform: scale(1.12);
 
                 .card-icon-bg {
-                    background: linear-gradient(135deg, #3f8dbc 0%, #5aa3d0 100%);
-                    box-shadow: 0 10px 30px rgba(63, 141, 188, 0.3);
+                    background: linear-gradient(135deg, #2B77A8 0%, #5aa3d0 100%);
+                    box-shadow: 0 10px 30px rgba(43, 119, 168, 0.3);
                 }
             }
 
             h3 {
-                color: #3f8dbc;
+                color: #2B77A8;
             }
         }
 
@@ -158,7 +158,7 @@
                 align-items: center;
                 justify-content: center;
                 font-size: 32px;
-                color: #3f8dbc;
+                color: #2B77A8;
                 transition: color 0.3s ease;
 
                 svg {
@@ -189,7 +189,7 @@
             right: 0;
             width: 100px;
             height: 100px;
-            background: linear-gradient(135deg, rgba(250, 219, 226, 0.5) 0%, transparent 100%);
+            background: linear-gradient(135deg, rgba(232, 243, 250, 0.5) 0%, transparent 100%);
             border-radius: 50% 0;
             pointer-events: none;
         }
@@ -199,8 +199,8 @@
         margin-top: 60px;
 
         .footer-card {
-            background: linear-gradient(135deg, rgba(63, 141, 188, 0.15) 0%, rgba(94, 163, 208, 0.1) 100%);
-            border: 2px solid rgba(63, 141, 188, 0.3);
+            background: linear-gradient(135deg, rgba(43, 119, 168, 0.15) 0%, rgba(94, 163, 208, 0.1) 100%);
+            border: 2px solid rgba(43, 119, 168, 0.3);
             border-radius: 16px;
             padding: 35px 40px;
             text-align: center;

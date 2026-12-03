@@ -3,6 +3,7 @@ import logo from '../../assets/footer_logo.png';
 import './Footer.scss';
 import { FaFacebookF, FaInstagram, FaTwitter, FaPhoneAlt, FaClock, FaMapMarkerAlt } from "react-icons/fa";
 import { Link } from 'react-router-dom';
+import CLINIC from '../../config/clinic';
 
 const Footer = () => {
 
@@ -32,17 +33,17 @@ const Footer = () => {
     const footerContacts = [
         {
             'title': 'Phone',
-            'info': '(123) 456-7890',
+            'info': CLINIC.phone.display,
             'icon': FaPhoneAlt
         },
         {
             'title': 'Hours',
-            'info': '10:00 AM - 8:30 PM',
+            'info': CLINIC.hours.weekdays,
             'icon': FaClock
         },
         {
             'title': 'Address',
-            'info': '123 Dental Street, Your City, State 12345',
+            'info': CLINIC.address,
             'icon': FaMapMarkerAlt
         }
     ]
@@ -53,16 +54,16 @@ const Footer = () => {
                 <div className="row">
                     <div className="col-lg-6 col-md-5">
                         <div className="footer-logo">
-                            <img src={logo} alt="logo" />
+                            <img loading="lazy" decoding="async" src={logo} alt={CLINIC.name} />
                         </div>
                         <p>Smile Connect Dental delivers comprehensive, modern dental care with a patient-first approach. Using advanced technology and proven techniques, we focus on long-term oral health and confident smiles—not quick fixes.</p>
 
                         <div className="social-logo">
                             <p>Follow us on</p>
                             <ul>
-                                <li><a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer"><FaFacebookF/></a></li>
-                                <li><a href="https://www.twitter.com" target="_blank" rel="noopener noreferrer"><FaTwitter/></a></li>
-                                <li><a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer"><FaInstagram/></a></li>
+                                <li><a href={CLINIC.social.facebook} target="_blank" rel="noopener noreferrer" aria-label="Facebook"><FaFacebookF/></a></li>
+                                <li><a href={CLINIC.social.twitter} target="_blank" rel="noopener noreferrer" aria-label="Twitter"><FaTwitter/></a></li>
+                                <li><a href={CLINIC.social.instagram} target="_blank" rel="noopener noreferrer" aria-label="Instagram"><FaInstagram/></a></li>
                             </ul>
                         </div>
                     </div>
@@ -100,7 +101,7 @@ const Footer = () => {
 
                 <div className="copyright-area">
                     <div className='copy-text'>
-                        <p>&copy; Dentalist. All Right Reserved</p>
+                        <p>&copy; {new Date().getFullYear()} {CLINIC.name}. All rights reserved.</p>
                     </div>  
                     <div className='copy-links'>
                         <ul>

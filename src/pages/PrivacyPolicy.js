@@ -2,6 +2,7 @@ import React from 'react';
 import Navbar from '../components/Navbar/Navbar';
 import Footer from '../sections/Footer/Footer';
 import './LegalPages.scss';
+import CLINIC from '../config/clinic';
 
 const PrivacyPolicy = () => {
     return (
@@ -148,9 +149,9 @@ const PrivacyPolicy = () => {
                                 please contact us:
                             </p>
                             <ul>
-                                <li><strong>Email:</strong> privacy@smileconnectdental.com</li>
-                                <li><strong>Phone:</strong> (123) 456-7890</li>
-                                <li><strong>Address:</strong> 123 Dental Street, Your City, State 12345</li>
+                                <li><strong>Email:</strong> {CLINIC.email}</li>
+                                <li><strong>Phone:</strong> {CLINIC.phone.display}</li>
+                                <li><strong>Address:</strong> {CLINIC.address}</li>
                             </ul>
                             <p>
                                 We will respond to your inquiries within a reasonable timeframe and make reasonable efforts to address your 

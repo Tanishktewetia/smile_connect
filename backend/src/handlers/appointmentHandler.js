@@ -38,15 +38,13 @@ const submitAppointment = async (req, res) => {
             if (error.code === '42501') {
                 return res.status(403).json({
                     success: false,
-                    message: 'Database permission error. Please contact support.',
-                    error: 'RLS policy not configured'
+                    message: 'Database permission error. Please contact support.'
                 });
             }
             
             return res.status(400).json({
                 success: false,
-                message: 'Failed to submit form. Please try again.',
-                error: error.message
+                message: 'Failed to submit form. Please try again.'
             });
         }
 

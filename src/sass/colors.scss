@@ -1,4 +1,9 @@
-$color-blue: #583FBC;
+// Brand palette. $color-blue is the primary brand blue; it passes WCAG AA
+// (4.5:1) against white text, so it is safe for buttons and small labels.
+$color-blue: #2B77A8;
+$color-blue-dark: #1F5A80;
+$color-blue-light: #9FD3F0;
+$color-blue-soft: #E8F3FA;
 $color-black: #181945;
 $color-white: #ffffff;
-$color-gray: #74758F;
+$color-gray: #626675;

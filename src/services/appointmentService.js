@@ -1,5 +1,6 @@
-// Frontend API service for form submissions
-const API_BASE_URL = 'http://localhost:5000/api';
+// Frontend API service for form submissions.
+// Set REACT_APP_API_URL in Vercel to the deployed backend (e.g. https://api.example.com/api).
+const API_BASE_URL = (process.env.REACT_APP_API_URL || 'http://localhost:5000/api').replace(/\/$/, '');
 
 export const submitAppointmentForm = async (formData, formType = 'contact_page') => {
     try {
@@ -36,34 +37,6 @@ export const submitAppointmentForm = async (formData, formType = 'contact_page')
         return {
             success: false,
             message: error.message || 'An error occurred while submitting the form'
-        };
-    }
-};
-
-export const getAppointments = async () => {
-    try {
-        const response = await fetch(`${API_BASE_URL}/appointments`, {
-            method: 'GET',
-            headers: {
-                'Content-Type': 'application/json'
-            }
-        });
-
-        const data = await response.json();
-
-        if (!response.ok) {
-            throw new Error(data.message || 'Failed to fetch appointments');
-        }
-
-        return {
-            success: true,
-            data: data.data
-        };
-
-    } catch (error) {
-        return {
-            success: false,
-            message: error.message || 'An error occurred'
         };
     }
 };

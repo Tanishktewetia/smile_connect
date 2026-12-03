@@ -17,7 +17,8 @@
         left: 0;
         right: 0;
         bottom: 0;
-        background: rgba(0, 0, 0, 0.5);
+        // Darker on the text side so the headline stays readable over the photo.
+        background: linear-gradient(90deg, rgba(12, 24, 40, 0.82) 0%, rgba(12, 24, 40, 0.6) 50%, rgba(12, 24, 40, 0.35) 100%);
         z-index: 0;
     }
 }
@@ -27,8 +28,13 @@
         font-size: 64px;
         font-weight: 700;
         margin-bottom: 20px;
-        color: #faef27;
-        line-height: 1.2;
+        color: $color-white;
+        line-height: 1.15;
+        letter-spacing: -0.02em;
+
+        .highlight {
+            color: $color-blue-light;
+        }
     }
     position: relative;
     z-index: 1;
@@ -70,7 +76,7 @@
                 align-items: center;
                 justify-content: center;
                 font-size: 18px;
-                color: #3f8dbc;
+                color: #2B77A8;
                 flex-shrink: 0;
 
                 &:before {
@@ -102,6 +108,16 @@
                     font-weight: 700;
                     color: white;
                     margin-bottom: 0;
+
+                    a {
+                        color: inherit;
+                        text-decoration: none;
+
+                        &:hover,
+                        &:focus-visible {
+                            text-decoration: underline;
+                        }
+                    }
                 }
             }
         }
@@ -109,8 +125,8 @@
     
     .book-now-btn {
         display: none;
-        background: #faef27;
-        color: #3f8dbc;
+        background: $color-white;
+        color: $color-blue;
         border: none;
         padding: 12px 30px;
         font-size: 14px;
@@ -124,7 +140,7 @@
         &:hover {
             background: #fff;
             transform: translateY(-2px);
-            box-shadow: 0 4px 12px rgba(250, 239, 39, 0.3);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
         }
     }
 }
@@ -142,7 +158,7 @@
     // Banner CSS
     .banner-section {
         height: 100%;
-        margin-top: 70px;
+        margin-top: 100px; // clears the fixed announcement bar + navbar
     }
     .banner-img-area {
         .banner-img {

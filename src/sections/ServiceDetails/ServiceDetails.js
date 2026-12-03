@@ -1,9 +1,9 @@
 import React from 'react';
 import './ServiceDetails.scss';
-import serviceImage1 from '../../assets/service/1.png';
-import serviceImage2 from '../../assets/service/2.png';
-import serviceImage3 from '../../assets/service/3.png';
-import serviceImage4 from '../../assets/service/4.png';
+import serviceImage1 from '../../assets/service/1.jpg';
+import serviceImage2 from '../../assets/service/2.jpg';
+import serviceImage3 from '../../assets/service/3.jpg';
+import serviceImage4 from '../../assets/service/4.jpg';
 
 const ServiceDetails = () => {
     const services = [
@@ -49,7 +49,7 @@ const ServiceDetails = () => {
                         <div key={service.id} className="col-lg-3 col-md-6 mb-4">
                             <div className="service-card">
                                 <div className="service-image-wrapper">
-                                    <img src={service.image} alt={service.title} className="service-image"/>
+                                    <img loading="lazy" decoding="async" src={service.image} alt={service.title} className="service-image"/>
                                 </div>
                                 <div className="service-content">
                                     <h3>{service.title}</h3>

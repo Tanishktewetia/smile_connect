@@ -15,7 +15,7 @@
 
             span {
                 display: inline-block;
-                background: rgba(63, 141, 188, 0.1);
+                background: rgba(43, 119, 168, 0.1);
                 color: $color-blue;
                 padding: 8px 16px;
                 border-radius: 20px;
@@ -83,7 +83,7 @@
         opacity: 0.12;
         z-index: 1;
         transform: rotate(25deg);
-        box-shadow: 0 15px 40px rgba(63, 141, 188, 0.2);
+        box-shadow: 0 15px 40px rgba(43, 119, 168, 0.2);
     }
 
     .frame-accent-bottom {
@@ -92,12 +92,12 @@
         left: 30px;
         width: 160px;
         height: 160px;
-        background: linear-gradient(135deg, #FADBE2, rgba(250, 219, 226, 0.5));
+        background: linear-gradient(135deg, #E8F3FA, rgba(232, 243, 250, 0.5));
         border-radius: 36px;
         opacity: 0.15;
         z-index: 1;
         transform: rotate(-25deg);
-        box-shadow: 0 15px 40px rgba(250, 219, 226, 0.2);
+        box-shadow: 0 15px 40px rgba(232, 243, 250, 0.2);
     }
 }
 

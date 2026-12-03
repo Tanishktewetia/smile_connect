@@ -5,6 +5,7 @@ import {Link} from 'react-router-dom';
 import AnnouncementBar from '../AnnouncementBar/AnnouncementBar';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faPhone } from '@fortawesome/free-solid-svg-icons';
+import CLINIC from '../../config/clinic';
 
 const Navbar = () => {
 
@@ -60,7 +61,7 @@ const Navbar = () => {
                             {/* Navbar Button */}
                             <div className="theme-btn">
                                 <Link to="/contact">Book appointment</Link>
-                                <a href="tel:(123) 456-7890" className="call-now-btn"><FontAwesomeIcon icon={faPhone} /> Call Now</a>
+                                <a href={CLINIC.phone.href} className="call-now-btn"><FontAwesomeIcon icon={faPhone} /> Call Now</a>
                             </div>
                         </div>
                     </div>

@@ -4,6 +4,7 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faMapMarkerAlt, faClock, faPhone, faEnvelope } from '@fortawesome/free-solid-svg-icons';
 import Notification from '../Notification/Notification';
 import { submitAppointmentForm } from '../../services/appointmentService';
+import CLINIC from '../../config/clinic';
 
 const ContactForm = () => {
     const [formData, setFormData] = useState({
@@ -123,7 +124,7 @@ const ContactForm = () => {
             <div className="container">
                 <div className="form-and-info-container">
                     {/* Form Section */}
-                    <div className="form-container" data-aos="fade-right" data-aos-duration="2000">
+                    <div className="form-container">
                         <div className="form-header">
                             <h2>Book Your Appointment</h2>
                             <p>Fill out the form to schedule your dental appointment</p>
@@ -134,6 +135,7 @@ const ContactForm = () => {
                                 <div className="form-group">
                                     <label>Full Name *</label>
                                     <input
+                            aria-label="Enter your full name"
                                         type="text"
                                         name="name"
                                         placeholder="Enter your full name"
@@ -145,6 +147,7 @@ const ContactForm = () => {
                                 <div className="form-group">
                                     <label>Email Address *</label>
                                     <input
+                            aria-label="Enter your email"
                                         type="email"
                                         name="email"
                                         placeholder="Enter your email"
@@ -159,6 +162,7 @@ const ContactForm = () => {
                                 <div className="form-group">
                                     <label>Phone Number *</label>
                                     <input
+                            aria-label="Enter your phone number"
                                         type="tel"
                                         name="phone"
                                         placeholder="Enter your phone number"
@@ -170,6 +174,7 @@ const ContactForm = () => {
                                 <div className="form-group">
                                     <label>Address</label>
                                     <input
+                            aria-label="Enter your address (Optional)"
                                         type="text"
                                         name="address"
                                         placeholder="Enter your address (Optional)"
@@ -183,6 +188,7 @@ const ContactForm = () => {
                                 <div className="form-group">
                                     <label>Select Service *</label>
                                     <select
+                            aria-label="Select service"
                                         name="service"
                                         value={formData.service}
                                         onChange={handleChange}
@@ -197,6 +203,7 @@ const ContactForm = () => {
                                 <div className="form-group">
                                     <label>Appointment Date *</label>
                                     <input
+                            aria-label="Preferred date"
                                         type="date"
                                         name="date"
                                         value={formData.date}
@@ -214,6 +221,7 @@ const ContactForm = () => {
                                         {timeSlots.map((slot, idx) => (
                                             <label key={idx} className="time-option">
                                                 <input
+                            aria-label="Select time slot"
                                                     type="radio"
                                                     name="time"
                                                     value={slot}
@@ -227,6 +235,7 @@ const ContactForm = () => {
                                     </div>
                                     {/* Mobile: Dropdown */}
                                     <select
+                            aria-label="Select time slot"
                                         name="time"
                                         value={formData.time}
                                         onChange={handleChange}
@@ -245,6 +254,7 @@ const ContactForm = () => {
                                 <div className="form-group full-width">
                                     <label>Message / Special Requests</label>
                                     <textarea
+                            aria-label="Any additional information or special requests..."
                                         name="message"
                                         placeholder="Any additional information or special requests..."
                                         value={formData.message}
@@ -261,7 +271,7 @@ const ContactForm = () => {
                     </div>
 
                     {/* Info Section */}
-                    <div className="clinic-info" data-aos="fade-left" data-aos-duration="2000">
+                    <div className="clinic-info">
                         <h3>Contact Information</h3>
                         
                         <div className="info-card">
@@ -270,7 +280,7 @@ const ContactForm = () => {
                             </div>
                             <div className="info-details">
                                 <h4>Address</h4>
-                                <p>123 Dental Street, Connaught Place<br/>New Delhi, Delhi 110001<br/>India</p>
+                                <p>{CLINIC.address}</p>
                             </div>
                         </div>
 
@@ -280,7 +290,7 @@ const ContactForm = () => {
                             </div>
                             <div className="info-details">
                                 <h4>Working Hours</h4>
-                                <p>Monday - Friday: 10:00 AM - 8:30 PM<br/>Saturday: 10:00 AM - 6:00 PM<br/>Sunday: Closed</p>
+                                <p>{CLINIC.hours.weekdays}<br/>{CLINIC.hours.sunday}</p>
                             </div>
                         </div>
 
@@ -290,7 +300,7 @@ const ContactForm = () => {
                             </div>
                             <div className="info-details">
                                 <h4>Phone</h4>
-                                <p><a href="tel:(123) 456-7890">(123) 456-7890</a><br/>Emergency: Available 24/7</p>
+                                <p><a href={CLINIC.phone.href}>{CLINIC.phone.display}</a><br/>Emergency: Available 24/7</p>
                             </div>
                         </div>
 
@@ -300,7 +310,7 @@ const ContactForm = () => {
                             </div>
                             <div className="info-details">
                                 <h4>Email</h4>
-                                <p><a href="mailto:info@smileconnect.com">info@smileconnect.com</a><br/><a href="mailto:appointments@smileconnect.com">appointments@smileconnect.com</a></p>
+                                <p><a href={`mailto:${CLINIC.email}`}>{CLINIC.email}</a></p>
                             </div>
                         </div>
                     </div>

@@ -14,7 +14,7 @@ const Priority = () => {
                             <div className="photo-frame">
                                 <div className="frame-border">
                                     <div className="frame-inner">
-                                        <img src={priorityImg} alt="Our Priority" />
+                                        <img loading="lazy" decoding="async" src={priorityImg} alt="Our Priority" />
                                     </div>
                                 </div>
                                 <div className="frame-accent-top"></div>

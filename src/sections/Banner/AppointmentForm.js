@@ -112,6 +112,7 @@ const AppointmentForm = () => {
                 <div className="form-row">
                     <div className="form-group">
                         <input
+                            aria-label="Your Name"
                             type="text"
                             name="name"
                             placeholder="Your Name"
@@ -122,6 +123,7 @@ const AppointmentForm = () => {
                     </div>
                     <div className="form-group">
                         <input
+                            aria-label="Email Address"
                             type="email"
                             name="email"
                             placeholder="Email Address"
@@ -135,6 +137,7 @@ const AppointmentForm = () => {
                 <div className="form-row">
                     <div className="form-group">
                         <input
+                            aria-label="Phone Number"
                             type="tel"
                             name="phone"
                             placeholder="Phone Number"
@@ -145,6 +148,7 @@ const AppointmentForm = () => {
                     </div>
                     <div className="form-group">
                         <select
+                            aria-label="Select service"
                             name="service"
                             value={formData.service}
                             onChange={handleChange}
@@ -163,6 +167,7 @@ const AppointmentForm = () => {
                 <div className="form-row">
                     <div className="form-group">
                         <select
+                            aria-label="Select time slot"
                             name="timeSlot"
                             value={formData.timeSlot}
                             onChange={handleChange}
@@ -178,6 +183,7 @@ const AppointmentForm = () => {
                     </div>
                     <div className="form-group">
                         <input
+                            aria-label="Preferred date"
                             type="date"
                             name="date"
                             value={formData.date}
@@ -189,6 +195,7 @@ const AppointmentForm = () => {
 
                 <div className="form-group full-width">
                     <textarea
+                            aria-label="Additional Message or Notes"
                         name="message"
                         placeholder="Additional Message or Notes"
                         value={formData.message}
